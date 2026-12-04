@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { View, Text, TouchableOpacity, Pressable, FlatList, StyleSheet } from 'react-native';
 import { UPGRADES } from '../data/upgrades';
+import { OWNER } from '../config';
 
 function getCost(baseCost, owned) {
   return Math.floor(baseCost * Math.pow(1.4, owned));
@@ -63,7 +64,7 @@ export default function MineScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Mina de Cristales</Text>
+      <Text style={styles.title}>Mina de Cristales · {OWNER}</Text>
       <Text style={styles.counter}>{crystals} 💎</Text>
       <Text style={styles.perSec}>+{clickPower}/toque</Text>
 
